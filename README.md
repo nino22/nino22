@@ -11,7 +11,7 @@ github, justamente por estar sempre aprimorando os meus conhecimentos.
 
 ## 🚀 Minhas Skills
 
-![Minhas Skills](https://skillicons.dev/icons?i=html,css,js,php,python,java,django,spring,mysql,postgres,mongodb,git,github,docker,vscode)
+![Minhas Skills](https://skillicons.dev/icons?i=html,css,js,python,java,django,spring,postgres,git,github)
 
 
 ## 🌱 O que estou aprendendo recentemente
