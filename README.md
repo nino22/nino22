@@ -1,38 +1,19 @@
-# 👨‍💻Hi there, i am Nicolas Guilherme 
+# 👨‍💻 Olá pessoal, eu sou Nicolas Guilherme 
 
 ## 🧑 Quem sou eu?
 
-Meu nome é Nicolas Guilherme, gosto de tecnologia e assuntos aversos, mas 
-falando sobre tecnologia esta é uma area a qual eu estou aprendendo desde
-os meus 15 anos, ou seja desde de 2023, tenho uma certa experiência na 
-area e posso afirmar que é uma area a qual é necessária a qual a pessoa
-se dedique constantemente, por isso estou constantemente commitando neste
-github.
+Meu nome é Nicolas Guilherme, gosto de tecnologia e de explorar assuntos diversos. Minha trajetória na área de tecnologia começou aos 15 anos, em 2023, e, desde então, venho adquirindo conhecimentos e desenvolvendo minhas habilidades por meio de estudos e projetos práticos.
 
-## 🚀 Minhas habilidades
+Acredito que a tecnologia é uma área que exige dedicação, curiosidade e aprendizado contínuo. Por isso, mantenho meu GitHub constantemente atualizado, compartilhando projetos, aprimorando minhas habilidades, dando commits adversos e registrando minha evolução como desenvolvedor.
 
-### Front-end
-![Frontend](https://skillicons.dev/icons?i=html,css,js)
+## 🚀 Minhas Skills
 
-### Back-end
-![Backend](https://skillicons.dev/icons?i=php,python,java)
-
-### Frameworks
-![Frameworks](https://skillicons.dev/icons?i=django,spring)
-
-### Banco de dados
-![Database](https://skillicons.dev/icons?i=mysql,postgres,mongodb)
-
-### Ferramentas
-![Tools](https://skillicons.dev/icons?i=git,github,docker,vscode)
+![Minhas Skills](https://skillicons.dev/icons?i=html,css,js,php,python,java,django,spring,mysql,postgres,mongodb,git,github,docker,vscode)
 
 
 ## 🌱 O que estou aprendendo recentemente
 
-Atualmente estou apredendo Spring Boot(framework mais famoso de Java), pois em geral
-é o framework de java ao qual permite fazer diversas formas uma api, assim podendo
-atuar como back-end, e em geral porque java é a linguagem a qual eu achei mais interessante
-e modular o back-end.
+Atualmente, estou aprofundando meus conhecimentos em Spring Boot, um dos frameworks mais populares do Java, que oferece diversas possibilidades para o desenvolvimento de APIs e aplicações back-end. Escolhi me dedicar a essa tecnologia porque o Java foi a linguagem com a qual mais me identifiquei, principalmente pela sua organização, modularidade e versatilidade no desenvolvimento back-end.
 
 ## 📫 Contatos:
 
