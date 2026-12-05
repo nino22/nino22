@@ -24,10 +24,6 @@ coisas bem interessantes que possa fazer nele, estou tentando me especializar no
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](http://wa.me/19996055075)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nicolas12344599/)
 
-## 📊 Estastísticas
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=nicolasguilherme&show_icons=true&theme=tokyonight)
-
 ## 🙌 Obrigado, aproveite o github ^_^
 
 
