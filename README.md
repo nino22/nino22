@@ -26,8 +26,7 @@ coisas bem interessantes que possa fazer nele, estou tentando me especializar no
 
 ## 📊 Estastísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&locale=pt-br)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&locale=pt-br)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=nicolasguilherme&show_icons=true&theme=tokyonight)
 
 ## 🙌 Obrigado, aproveite o github ^_^
 
