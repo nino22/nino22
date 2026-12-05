@@ -24,7 +24,14 @@ coisas bem interessantes que possa fazer nele, estou tentando me especializar no
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](http://wa.me/19996055075)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nicolas12344599/)
 
+## 📊 Estastísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&locale=pt-br)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&locale=pt-br)
+
 ## 🙌 Obrigado, aproveite o github ^_^
+
+
 
 <!--
 **nino22/nino22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
