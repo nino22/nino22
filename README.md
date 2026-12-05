@@ -2,9 +2,12 @@
 
 ## 🧑 Quem sou eu?
 
-Meu nome é Nicolas Guilherme, gosto de tecnologia e de explorar assuntos diversos. Minha trajetória na área de tecnologia começou aos 15 anos, em 2023, e, desde então, venho adquirindo conhecimentos e desenvolvendo minhas habilidades por meio de estudos e projetos práticos.
+Meu nome é Nicolas Guilherme, gosto de tecnologias e de assuntos adversos. Minha trajetória na área de TI começou quando eu tinha apenas
+15 anos, em 2023, desde lá venho aprimorando os meus conhecimentos em programação. Em especial na area de programação a programação back-
+end que a area que mais me dedico.
 
-Acredito que a tecnologia é uma área que exige dedicação, curiosidade e aprendizado contínuo. Por isso, mantenho meu GitHub constantemente atualizado, compartilhando projetos, aprimorando minhas habilidades, dando commits adversos e registrando minha evolução como desenvolvedor.
+Como a area de TI é um tanto quanto extensa preciso estar estudando constantemente, por isso que verá centenas de commits ao ano que dou nesse
+github, justamente por estar sempre aprimorando os meus conhecimentos. 
 
 ## 🚀 Minhas Skills
 
@@ -13,7 +16,8 @@ Acredito que a tecnologia é uma área que exige dedicação, curiosidade e apre
 
 ## 🌱 O que estou aprendendo recentemente
 
-Atualmente, estou aprofundando meus conhecimentos em Spring Boot, um dos frameworks mais populares do Java, que oferece diversas possibilidades para o desenvolvimento de APIs e aplicações back-end. Escolhi me dedicar a essa tecnologia porque o Java foi a linguagem com a qual mais me identifiquei, principalmente pela sua organização, modularidade e versatilidade no desenvolvimento back-end.
+Nos tempos atuais, ando me aprofundando os meus conhecimentos em Spring Boot, um dos frameworks mais populares de Java, e que permite diversas
+coisas bem interessantes que possa fazer nele, estou tentando me especializar nos principais módulos do Spring Boot.
 
 ## 📫 Contatos:
 
